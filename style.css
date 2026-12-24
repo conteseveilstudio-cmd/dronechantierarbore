@@ -202,3 +202,10 @@ a.atout:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.
 /* Zone desservie : régions du Québec */
 .regions { list-style: none; padding: 0; margin: 1.2em 0; display: flex; flex-wrap: wrap; gap: .5em; }
 .regions li { padding: .35em .8em; border: 1px solid var(--doux); border-radius: 999px; font-size: .95rem; }
+
+/* ---------- Message après l'envoi du formulaire ---------- */
+.etat-envoi { outline: 0; }
+.etat-envoi:not(:empty) { padding: 14px 16px; border-radius: 10px; background: var(--blanc); border-left: 4px solid var(--orange); }
+.etat-envoi.ok { border-left-color: #2e7d46; font-weight: 600; }
+.etat-envoi.erreur { border-left-color: #b3261e; }
+form button[disabled] { opacity: .6; cursor: wait; }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co https://www.formsubmit.co; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; form-action 'self' https://api.web3forms.com; connect-src 'self' https://api.web3forms.com; object-src 'none'; base-uri 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Contact et soumission | Drone Chantier Arbore</title>
 <meta name="description" content="Demandez une soumission gratuite : vidéo par drone, photogrammétrie et plans 3D, abattage d'arbres ou rénovation légère. Chantier Arbore inc., Saint-Cuthbert : 438-502-3438.">
@@ -58,11 +58,12 @@
       </ul>
     </div>
 
-    <form action="https://formsubmit.co/6f2a4045acc7e98440b29aa9648448c2" method="POST">
+    <form id="demande" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="6adb8645-5c02-4441-81e9-ddc149ec9599">
       <h2 style="margin:0">Demande de soumission</h2>
-      <input type="hidden" name="_subject" value="Nouvelle demande — site Chantier Arbore">
-      <input type="hidden" name="_template" value="table">
-      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="subject" value="Nouvelle demande — site Chantier Arbore">
+      <input type="hidden" name="from_name" value="Site Drone Chantier Arbore">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
       <div class="ligne2">
         <label>Nom<input type="text" name="nom" required autocomplete="name"></label>
         <label>Téléphone<input type="tel" name="telephone" autocomplete="tel"></label>
@@ -91,6 +92,7 @@
       </label>
       <label>Décrivez votre projet<textarea name="message" required placeholder="Ex. : vidéo aérienne de ma ferme pour la mettre en vente, ou un gros érable mort près du garage."></textarea></label>
       <button class="bouton" type="submit">Envoyer la demande</button>
+      <div class="etat-envoi" role="status" aria-live="polite" tabindex="-1" data-tel="438-502-3438" data-mail="chantier.arbore@gmail.com"></div>
       <p class="note">Vous pouvez aussi nous écrire directement à <a href="mailto:chantier.arbore@gmail.com">chantier.arbore@gmail.com</a>.</p>
     </form>
   </div>
