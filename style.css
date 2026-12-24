@@ -173,6 +173,13 @@ textarea { min-height: 140px; resize: vertical; }
 .galerie.legendes figure { margin: 0; }
 .galerie.legendes figcaption { margin-top: 8px; font-weight: 600; color: var(--vert-fonce); font-size: .95rem; }
 
+.galerie.legendes img { height: auto; }
+.galerie.vedette { grid-template-columns: 1fr; margin-bottom: 24px; }
+.galerie.vedette img { aspect-ratio: 16/9; }
+.galerie.portrait { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-bottom: 24px; }
+.galerie.portrait img { aspect-ratio: 9/16; }
+.galerie.large { grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }
+
 /* ---------- Logo à 3 pastilles ---------- */
 .logo .icones { display: flex; flex: none; }
 .logo .icones svg { width: 32px; height: 32px; border-radius: 50%; box-shadow: 0 0 0 2px var(--vert-fonce); }
