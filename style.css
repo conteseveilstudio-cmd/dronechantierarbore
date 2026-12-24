@@ -3,7 +3,8 @@
   --vert-fonce: #142519;
   --vert-pale: #eef3ee;
   --orange: #e0703a;
-  --orange-fonce: #c75a26;
+  --orange-fonce: #b84e1c;   /* liens, étiquettes et boutons : assez foncé pour bien lire */
+  --orange-survol: #963d13;
   --texte: #1c2420;
   --doux: #5b6a62;
   --ligne: #dbe3dc;
@@ -43,8 +44,8 @@ p { margin: 0 0 1em; }
 .menu { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
 .menu a { white-space: nowrap; color: var(--blanc); text-decoration: none; padding: 8px 12px; border-radius: 8px; font-weight: 500; font-size: .95rem; }
 .menu a:hover, .menu a[aria-current="page"] { background: rgba(255,255,255,.12); }
-.menu .bouton { background: var(--orange); }
-.menu .bouton:hover, .menu .bouton[aria-current="page"] { background: var(--orange-fonce); }
+.menu .bouton { background: var(--orange-fonce); }
+.menu .bouton:hover, .menu .bouton[aria-current="page"] { background: var(--orange-survol); }
 .menu-toggle { display: none; background: none; border: 1px solid rgba(255,255,255,.4); color: var(--blanc); border-radius: 8px; padding: 8px 12px; font: inherit; cursor: pointer; }
 
 @media (max-width: 1240px) {
@@ -56,16 +57,16 @@ p { margin: 0 0 1em; }
 
 /* ---------- Boutons ---------- */
 .bouton {
-  display: inline-block; background: var(--orange); color: var(--blanc) !important;
+  display: inline-block; background: var(--orange-fonce); color: var(--blanc) !important;
   text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 10px;
   border: 0; cursor: pointer; font-size: 1rem; transition: background .15s;
 }
-.bouton:hover { background: var(--orange-fonce); }
+.bouton:hover { background: var(--orange-survol); }
 .bouton.secondaire { background: transparent; border: 2px solid var(--blanc); }
 .bouton.secondaire:hover { background: rgba(255,255,255,.12); }
 /* Boutons « En savoir plus » des cartes : orange comme les autres */
-.bouton.contour { background: var(--orange); }
-.bouton.contour:hover { background: var(--orange-fonce); }
+.bouton.contour { background: var(--orange-fonce); }
+.bouton.contour:hover { background: var(--orange-survol); }
 
 /* ---------- Bannière ---------- */
 .banniere {
@@ -73,13 +74,15 @@ p { margin: 0 0 1em; }
   min-height: min(78vh, 680px); display: flex; align-items: flex-end;
   background: var(--vert-fonce) center/cover no-repeat;
 }
+.banniere { isolation: isolate; }
+.banniere .fond { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; }
 .banniere::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,20,14,.25) 0%, rgba(10,20,14,.78) 100%); }
 .banniere .conteneur { position: relative; padding: 80px 0 64px; }
 .banniere h1 { color: var(--blanc); max-width: 16ch; }
 .banniere p { font-size: 1.2rem; max-width: 46ch; opacity: .95; }
 .banniere .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .banniere.courte { min-height: 360px; }
-.etiquette { display: inline-block; background: rgba(224,112,58,.9); color: var(--blanc); font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; padding: 5px 10px; border-radius: 6px; margin-bottom: 14px; }
+.etiquette { display: inline-block; background: var(--orange-fonce); color: var(--blanc); font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; padding: 5px 10px; border-radius: 6px; margin-bottom: 14px; }
 
 /* ---------- Sections ---------- */
 section { padding: 72px 0; }

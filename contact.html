@@ -3,11 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co https://www.formsubmit.co; object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Contact et soumission | Drone Chantier Arbore</title>
 <meta name="description" content="Demandez une soumission gratuite : vidéo par drone, photogrammétrie et plans 3D, abattage d'arbres ou rénovation légère. Chantier Arbore inc., Saint-Cuthbert : 438-502-3438.">
 <meta property="og:title" content="Contact et soumission | Drone Chantier Arbore">
 <meta property="og:description" content="Demandez une soumission gratuite : vidéo par drone, photogrammétrie et plans 3D, abattage d'arbres ou rénovation légère. Chantier Arbore inc., Saint-Cuthbert : 438-502-3438.">
-<meta property="og:image" content="images/emprise-ligne.jpg">
+<meta property="og:image" content="https://dronechantierarbore.ca/images/emprise-ligne.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dronechantierarbore.ca/contact.html">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:site_name" content="Drone Chantier Arbore">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="canonical" href="https://dronechantierarbore.ca/contact.html">
@@ -29,7 +36,8 @@
   </div>
 </header>
 <main>
-<section class="banniere courte" style="background-image:url('images/emprise-ligne.jpg')">
+<section class="banniere courte">
+  <img class="fond" src="images/emprise-ligne.jpg" srcset="images/web/emprise-ligne-480.webp 480w, images/web/emprise-ligne-960.webp 960w, images/web/emprise-ligne-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="high">
   <div class="conteneur">
     <span class="etiquette">Soumission gratuite</span>
     <h1>Parlons de votre projet</h1>

@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://dronechantierarbore.ca/</loc></url>
-  <url><loc>https://dronechantierarbore.ca/drone-3d.html</loc></url>
-  <url><loc>https://dronechantierarbore.ca/abattage.html</loc></url>
-  <url><loc>https://dronechantierarbore.ca/renovation.html</loc></url>
-  <url><loc>https://dronechantierarbore.ca/a-propos.html</loc></url>
-  <url><loc>https://dronechantierarbore.ca/conteseveil.html</loc></url>
-  <url><loc>https://dronechantierarbore.ca/contact.html</loc></url>
+  <url><loc>https://dronechantierarbore.ca/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://dronechantierarbore.ca/drone-3d.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://dronechantierarbore.ca/abattage.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://dronechantierarbore.ca/renovation.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://dronechantierarbore.ca/a-propos.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://dronechantierarbore.ca/conteseveil.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://dronechantierarbore.ca/contact.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://dronechantierarbore.ca/3d/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://dronechantierarbore.ca/3d/grange/</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>

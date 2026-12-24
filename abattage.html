@@ -3,11 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co https://www.formsubmit.co; object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Abattage d'arbres partout au Québec | Drone Chantier Arbore</title>
 <meta name="description" content="Abattage d'arbres dangereux, morts ou nuisibles et ramassage du bois par un abatteur formé (carte CNESST, ASP Abattage). Partout au Québec.">
 <meta property="og:title" content="Abattage d'arbres partout au Québec | Drone Chantier Arbore">
 <meta property="og:description" content="Abattage d'arbres dangereux, morts ou nuisibles et ramassage du bois par un abatteur formé (carte CNESST, ASP Abattage). Partout au Québec.">
-<meta property="og:image" content="images/bois-coupe.jpg">
+<meta property="og:image" content="https://dronechantierarbore.ca/images/bois-coupe.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dronechantierarbore.ca/abattage.html">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:site_name" content="Drone Chantier Arbore">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="canonical" href="https://dronechantierarbore.ca/abattage.html">
@@ -29,7 +36,8 @@
   </div>
 </header>
 <main>
-<section class="banniere courte" style="background-image:url('images/bois-coupe.jpg')">
+<section class="banniere courte">
+  <img class="fond" src="images/bois-coupe.jpg" srcset="images/web/bois-coupe-480.webp 480w, images/web/bois-coupe-960.webp 960w, images/web/bois-coupe-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="high">
   <div class="conteneur">
     <span class="etiquette">Services</span>
     <h1>Abattage d'arbres</h1>
@@ -48,13 +56,13 @@
       </ul>
       <a class="bouton" href="contact.html">Demander une soumission</a>
     </div>
-    <img src="images/abattage-riviere.jpg" alt="Bord de rivière après abattage et ramassage du bois" loading="lazy">
+    <img src="images/abattage-riviere.jpg" srcset="images/web/abattage-riviere-480.webp 480w, images/web/abattage-riviere-960.webp 960w, images/web/abattage-riviere-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 560px" alt="Bord de rivière après abattage et ramassage du bois" loading="lazy">
   </div>
 </section>
 
 <section class="pale" id="lignes">
   <div class="conteneur deux-col">
-    <img src="images/emprise-corridor.jpg" alt="Corridor dégagé sous une ligne électrique en forêt" loading="lazy">
+    <img src="images/emprise-corridor.jpg" srcset="images/web/emprise-corridor-480.webp 480w, images/web/emprise-corridor-960.webp 960w, images/web/emprise-corridor-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 560px" alt="Corridor dégagé sous une ligne électrique en forêt" loading="lazy">
     <div>
       <span class="etiquette">Expérience terrain</span>
       <h2>Habitués au travail près des lignes</h2>
@@ -85,10 +93,10 @@
   <div class="conteneur">
     <h2>Quelques chantiers</h2>
     <div class="galerie">
-      <img src="images/bois-coupe.jpg" alt="Billots coupés après un abattage" loading="lazy">
-      <img src="images/emprise-ligne.jpg" alt="Emprise dégagée sous une ligne électrique" loading="lazy">
-      <img src="images/abattage-riviere.jpg" alt="Arbres abattus le long d'une rivière" loading="lazy">
-      <img src="images/lignes-haute-tension.jpg" alt="Chantier le long d'une ligne à haute tension" loading="lazy">
+      <img src="images/bois-coupe.jpg" srcset="images/web/bois-coupe-480.webp 480w, images/web/bois-coupe-960.webp 960w, images/web/bois-coupe-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 560px" alt="Billots coupés après un abattage" loading="lazy">
+      <img src="images/emprise-ligne.jpg" srcset="images/web/emprise-ligne-480.webp 480w, images/web/emprise-ligne-960.webp 960w, images/web/emprise-ligne-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 560px" alt="Emprise dégagée sous une ligne électrique" loading="lazy">
+      <img src="images/abattage-riviere.jpg" srcset="images/web/abattage-riviere-480.webp 480w, images/web/abattage-riviere-960.webp 960w, images/web/abattage-riviere-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 560px" alt="Arbres abattus le long d'une rivière" loading="lazy">
+      <img src="images/lignes-haute-tension.jpg" srcset="images/web/lignes-haute-tension-480.webp 480w, images/web/lignes-haute-tension-960.webp 960w, images/web/lignes-haute-tension-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 560px" alt="Chantier le long d'une ligne à haute tension" loading="lazy">
     </div>
   </div>
 </section>

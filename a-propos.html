@@ -3,11 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co https://www.formsubmit.co; object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>À propos | Drone Chantier Arbore (Chantier Arbore inc.)</title>
 <meta name="description" content="Chantier Arbore inc. : plus de 20 ans d'expérience sur les chantiers, compagnon charpentier-menuisier, abatteur formé et pilote de drone avancé.">
 <meta property="og:title" content="À propos | Drone Chantier Arbore (Chantier Arbore inc.)">
 <meta property="og:description" content="Chantier Arbore inc. : plus de 20 ans d'expérience sur les chantiers, compagnon charpentier-menuisier, abatteur formé et pilote de drone avancé.">
-<meta property="og:image" content="images/foret-vallee.jpg">
+<meta property="og:image" content="https://dronechantierarbore.ca/images/foret-vallee.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dronechantierarbore.ca/a-propos.html">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:site_name" content="Drone Chantier Arbore">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="canonical" href="https://dronechantierarbore.ca/a-propos.html">
@@ -29,7 +36,8 @@
   </div>
 </header>
 <main>
-<section class="banniere courte" style="background-image:url('images/foret-vallee.jpg')">
+<section class="banniere courte">
+  <img class="fond" src="images/foret-vallee.jpg" srcset="images/web/foret-vallee-480.webp 480w, images/web/foret-vallee-960.webp 960w, images/web/foret-vallee-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="high">
   <div class="conteneur">
     <span class="etiquette">À propos</span>
     <h1>Plus de 20 ans sur les chantiers</h1>
@@ -45,7 +53,7 @@
       <p>Aujourd'hui, Chantier Arbore met cette expérience au service de la vidéo par drone, de la photogrammétrie, de l'abattage d'arbres et de la rénovation légère : planification, estimation claire, sécurité et travail bien fait.</p>
       <a class="bouton" href="contact.html">Parlons de votre projet</a>
     </div>
-    <img src="images/emprise-ligne.jpg" alt="Emprise forestière dégagée" loading="lazy">
+    <img src="images/emprise-ligne.jpg" srcset="images/web/emprise-ligne-480.webp 480w, images/web/emprise-ligne-960.webp 960w, images/web/emprise-ligne-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 560px" alt="Emprise forestière dégagée" loading="lazy">
   </div>
 </section>
 

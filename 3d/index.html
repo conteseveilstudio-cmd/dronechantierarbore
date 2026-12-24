@@ -3,8 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>Relevé 3D par drone — Chantier Arbore inc.</title>
-<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<meta name="description" content="Démo interactive : relevé 3D par drone d'une propriété résidentielle, réalisé en photogrammétrie par Drone Chantier Arbore au Québec.">
+<link rel="canonical" href="https://dronechantierarbore.ca/3d/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Relevé 3D par drone — Chantier Arbore inc.">
+<meta property="og:description" content="Démo interactive : relevé 3D par drone d'une propriété résidentielle, réalisé en photogrammétrie par Drone Chantier Arbore au Québec.">
+<meta property="og:image" content="https://dronechantierarbore.ca/images/drone-saint-cuthbert.jpg">
+<meta property="og:url" content="https://dronechantierarbore.ca/3d/">
+<meta property="og:type" content="website">
+<script type="module" src="model-viewer.min.js"></script>
 <style>
   :root { --fond:#101418; --panneau:#1a2027; --texte:#eef1f3; --doux:#9aa6b2; --accent:#e0703a; --ligne:#2c353e; }
   * { box-sizing:border-box; }
@@ -64,7 +73,7 @@
 
 <script>
   const mv = document.getElementById('modele');
-  const charger = f => { mv.src = f + '?v=' + Date.now(); };
+  const charger = f => { mv.src = f; };
   const choix = document.getElementById('qualite');
   if (/Android|iPhone|iPad/i.test(navigator.userAgent)) choix.value = 'modele_3D_mobile.glb';
   charger(choix.value);
@@ -98,6 +107,3 @@
 </script>
 </body>
 </html>
-
-
-

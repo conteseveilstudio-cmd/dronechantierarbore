@@ -3,11 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co https://www.formsubmit.co; object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Création d'applications Android | Drone Chantier Arbore</title>
 <meta name="description" content="Création d'applications Android sur mesure pour entreprises et organismes, de l'idée jusqu'à la publication sur Google Play. Découvrez ContesÉveil, notre application de contes.">
 <meta property="og:title" content="Création d'applications Android | Drone Chantier Arbore">
 <meta property="og:description" content="Création d'applications Android sur mesure pour entreprises et organismes, de l'idée jusqu'à la publication sur Google Play. Découvrez ContesÉveil, notre application de contes.">
-<meta property="og:image" content="images/drone-allee-arbres.jpg">
+<meta property="og:image" content="https://dronechantierarbore.ca/images/drone-allee-arbres.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dronechantierarbore.ca/conteseveil.html">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:site_name" content="Drone Chantier Arbore">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="canonical" href="https://dronechantierarbore.ca/conteseveil.html">
@@ -29,7 +36,8 @@
   </div>
 </header>
 <main>
-<section class="banniere courte" style="background-image:url('images/drone-allee-arbres.jpg')">
+<section class="banniere courte">
+  <img class="fond" src="images/drone-allee-arbres.jpg" srcset="images/web/drone-allee-arbres-480.webp 480w, images/web/drone-allee-arbres-960.webp 960w, images/web/drone-allee-arbres-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="high">
   <div class="conteneur">
     <span class="etiquette">Création d'app</span>
     <h1>Création d'applications Android</h1>
